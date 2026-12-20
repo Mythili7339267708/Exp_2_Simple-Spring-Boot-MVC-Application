@@ -141,4 +141,11 @@ public class HomeController {
 ### application.properties:
  server.port=8081
 
+## Output:
+
+<img width="1219" height="463" alt="image" src="https://github.com/user-attachments/assets/9bba3a69-a6dc-4f37-9b26-64db587bbedf" />
+
+## Result:
+The Simple Spring Boot MVC Application was successfully developed and executed. The Controller handled the HTTP request, the Model passed data to the View, and Thymeleaf rendered the dynamic HTML page successfully in the browser. The application displayed the welcome message along with the personalized greeting.
+
 
